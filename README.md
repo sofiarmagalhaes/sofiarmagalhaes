@@ -105,6 +105,6 @@ Estou disponível para estabelecer novos contactos profissionais, partilhar conh
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sofiareisdemagalhaes)
 [![GitHub](https://img.shields.io/badge/GitHub-24292E?logo=github&logoColor=white)](https://github.com/sofiarmagalhaes)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?logo=gmail&logoColor=white)](mailto:sofiarmagalhaes@gmail.com)
+![E-mail](https://img.shields.io/badge/E--mail-D14836?logo=gmail&logoColor=white)
 
 **E-mail:** sofiarmagalhaes@gmail.com
